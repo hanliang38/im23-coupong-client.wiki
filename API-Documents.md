@@ -1,0 +1,18 @@
+# API Document
+[API_Link](https://skins0329.gitbook.io/coupong/)
+
+![스크린샷, 2020-11-11 18-27-08](https://user-images.githubusercontent.com/66916041/98793923-d931d180-244b-11eb-8386-c153f85df8e4.png)
+![스크린샷, 2020-11-11 18-27-19](https://user-images.githubusercontent.com/66916041/98793930-db942b80-244b-11eb-8de3-e7a705401bb7.png)
+![스크린샷, 2020-11-11 18-27-29](https://user-images.githubusercontent.com/66916041/98793935-dcc55880-244b-11eb-855d-66b38f2d84c5.png)
+![스크린샷, 2020-11-11 18-27-40](https://user-images.githubusercontent.com/66916041/98793944-de8f1c00-244b-11eb-8b1a-9074f38dca34.png)
+![스크린샷, 2020-11-11 18-27-50](https://user-images.githubusercontent.com/66916041/98793948-e058df80-244b-11eb-9faa-1e136f8952cf.png)
+![스크린샷, 2020-11-11 18-27-59](https://user-images.githubusercontent.com/66916041/98793956-e18a0c80-244b-11eb-9863-fc665a4a1f94.png)
+![스크린샷, 2020-11-11 18-28-07](https://user-images.githubusercontent.com/66916041/98793966-e353d000-244b-11eb-9b8f-2c67d812bd9b.png)
+![스크린샷, 2020-11-11 18-28-15](https://user-images.githubusercontent.com/66916041/98793976-e51d9380-244b-11eb-89c7-e87a2669e815.png)
+![스크린샷, 2020-11-11 18-28-23](https://user-images.githubusercontent.com/66916041/98793992-e77fed80-244b-11eb-963c-b9f0e23e7470.png)
+![스크린샷, 2020-11-11 18-28-32](https://user-images.githubusercontent.com/66916041/98793999-e949b100-244b-11eb-99eb-473b7cef0da6.png)
+![스크린샷, 2020-11-11 18-28-40](https://user-images.githubusercontent.com/66916041/98794011-ea7ade00-244b-11eb-960d-30b028f90109.png)
+![스크린샷, 2020-11-11 18-28-48](https://user-images.githubusercontent.com/66916041/98794017-ec44a180-244b-11eb-8ce2-e345d3a2ec42.png)
+![스크린샷, 2020-11-11 18-28-57](https://user-images.githubusercontent.com/66916041/98794023-ee0e6500-244b-11eb-8b05-abe87344697d.png)
+![스크린샷, 2020-11-11 18-29-04](https://user-images.githubusercontent.com/66916041/98794033-ef3f9200-244b-11eb-8395-55e17447c739.png)
+![스크린샷, 2020-11-11 18-29-13](https://user-images.githubusercontent.com/66916041/98794039-f1095580-244b-11eb-8b29-24fa5792256e.png)
