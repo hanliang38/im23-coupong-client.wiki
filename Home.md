@@ -1,1 +1,17 @@
-Welcome to the im23-coupong-client wiki!
+# 프로젝트 소개
+## LOGO
+![coupong little](https://user-images.githubusercontent.com/66916041/98778884-5baf9680-2436-11eb-819e-86cc6c73b6b3.png)
+
+## About
+동생이 스스로 할 일을 하는 것을 돕기 위해,
+칭찬스티커판을 만들어 준 적이 있나요?
+
+부모님의 생신날 집안일 쿠폰을 만들어 선물해 본 경험이 있지 않나요?
+
+종이나 스티커 없이도 여러분이 직접 스티커판이나 쿠폰을 만들 수 있도록 
+
+저희가 도와드리겠습니다!
+
+**_"진심이 담긴 선물을 만들어 주는 곳"_**
+
+****Coupong**** 입니다. :+1: 
